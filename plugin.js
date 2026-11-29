@@ -35,9 +35,20 @@
                         .footer-link:hover {
                             color: #cd0000;
                         }
+                        .footer-columns {
+                        display: grid;
+                        grid-template-columns: repeat(3, minmax(0, 1fr));
+                        gap: 2rem;
+                        }
+                        
+                        @media (max-width: 768px) {
+                        .footer-columns {
+                        grid-template-columns: 1fr;
+                        }
+                        }
                     </style>
                     <footer>
-                        <div>
+                        <div class="footer-columns">
                             <!-- Column 1: Explore -->
                             <div>
                                 <h3 class="footer-heading">Explore</h3>
